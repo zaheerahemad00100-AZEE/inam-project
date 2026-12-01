@@ -1,0 +1,6 @@
+{
+  "name": "TYCS Student Result Management System",
+  "description": "Student Result Management System for Third Year Computer Science with public result lookup, printable marksheets, and an admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
